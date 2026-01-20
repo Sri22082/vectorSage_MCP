@@ -1,0 +1,26 @@
+[project]
+name = "vectorsage"
+version = "1.0.0"
+description = "VectorSage — Intelligent RAG Knowledge System that reads your PDFs and provides expert insights"
+authors = [{name = "Harsh Rohilla", email = "harshrohilla9876@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "boto3>=1.35.0",
+    "requests-aws4auth>=1.2.3",
+    "opensearch-py>=2.6.0",
+    "dataset>=1.6.2",
+    "evaluate>=0.4.6",
+    "fastmcp>=2.13.3",
+    "langchain>=1.1.2",
+    "langchain-text-splitters>=1.0.0",
+    "pandas>=2.3.3",
+    "pdfplumber>=0.11.8",
+    "pinecone>=8.0.0",
+    "pypdf>=6.4.2",
+    "python-dotenv>=1.2.1",
+    "ragas>=0.4.1",
+    "rapidfuzz>=3.14.3",
+    "sentence-transformers>=5.1.2",
+]
